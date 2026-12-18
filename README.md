@@ -43,10 +43,6 @@ DeviceDebugTool.sln
 DEV-001,24.5,101.3,1450
 ```
 
-## 文档
-
-- [设计说明](docs/设计说明.md)
-
 ## 范围说明
 
 本工具只做 WinForms 演示，不包含 MySQL 落库、UDP 发现、配置对话框和单元测试；这些能力在 WPF 项目 `DeviceMonitor` 中已实现。
